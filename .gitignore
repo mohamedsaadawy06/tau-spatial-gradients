@@ -1,0 +1,26 @@
+# Manuscript files
+highlights.md
+manuscript.md
+submission_manuscript.md
+research_proposal.md
+manuscript/
+
+# Main figures (keep supplementary figures)
+data/figures/Figure1_*.png
+data/figures/Figure2_*.png
+data/figures/Figure3_*.png
+data/figures/graphical*.png
+
+# Word docs
+*.docx
+
+# Large data file
+data/Visium_SPG_AD_wholegenome.h5ad
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS junk
+Thumbs.db
+.DS_Store
